@@ -21,6 +21,9 @@ main =
     match "css/*.css" $ do
       route idRoute
       compile compressCssCompiler
+    match "repl25-notes/*.pdf" $ do
+      route idRoute
+      compile copyFileCompiler
     match "papers/*" $ do
       route idRoute
       compile copyFileCompiler
