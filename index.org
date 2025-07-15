@@ -22,6 +22,10 @@ replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
 * Research
+- Algorithmic Conversion with Surjective Pairing:  A Syntactic and Untyped Approach
+  (*Under Submission*, [[file:papers/conf.pdf][draft]])  ::
+  *Yiyun Liu*, Stephanie Weirich
+
 - Consistency of a Dependent Calculus of Indistinguishability (*POPL25*, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]]) ::
   *Yiyun Liu*, Jonathan Chan, Stephanie Weirich
 

@@ -9,7 +9,7 @@ hakyllConfig :: Configuration
 hakyllConfig =
   defaultConfiguration
     { deployCommand =
-        "rsync  -ave ssh --rsync-path=/usr/bin/openrsync _site/ ohqo@192.168.77.4:/var/www/htdocs/electriclam.com --delete"
+        "rsync  -ave 'ssh -p 10087'  _site/ alcymd@electriclam.com:/var/www/infopage --delete"
     }
 
 pandocOptions :: WriterOptions
