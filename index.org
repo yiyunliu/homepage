@@ -5,7 +5,7 @@
 - Blog :: [[https://blog.electriclam.com][blog.electriclam.com]]
 - Git :: [[https://github.com/yiyunliu][yiyunliu@github]], [[https://git.electriclam.com/yiyunliu][forgejo]]
 
-I am currently a fourth-year CS PhD student at University of
+I am currently a fifth-year CS PhD student at University of
 Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie Weirich]]. I got my MS degree from University of Maryland, advised
 by [[https://mhicks.me/][Prof. Michael Hicks]].
 
