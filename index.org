@@ -11,12 +11,12 @@ by [[https://mhicks.me/][Prof. Michael Hicks]].
 
 My current research is about integrating dependently typed
 programming languages and graded type systems. I investigate how
-dependent types and grades can benefit from each other. I spend a lot
-of my time working in a proof assistant:
-I mechanize
+dependent types and grades can benefit from each other.
+
+I spend a lot of my time working in the Rocq proof assistant: I mechanize
 all my correctness proofs, from syntactic type soundness to semantic
-logical consistency. And I'm looking for ways to make such proofs as
-streamlined as possible so we can be more confident about the design
+logical consistency. And I look for ways to make such proofs as
+streamlined as possible, so we can be more confident about the design
 of our systems while still being productive at exploring new features.
 
 My past research involves formal verification of
