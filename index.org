@@ -22,23 +22,28 @@ replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
 * Research
-- Algorithmic Conversion with Surjective Pairing:  A Syntactic and Untyped Approach
-  (*Under Submission*, [[file:papers/conf.pdf][draft]])  ::
-  *Yiyun Liu*, Stephanie Weirich
-
-- Consistency of a Dependent Calculus of Indistinguishability (*POPL25*, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]]) ::
-  *Yiyun Liu*, Jonathan Chan, Stephanie Weirich
-
-- Theoretical Pearl: Short and Mechanized Logical Relation for Dependent Type Theories (Unpublished, [[file:papers/mltt.pdf][draft]]) ::
-  *Yiyun Liu*, Jonathan Chan, Stephanie Weirich
-
-- Internalizing Indistinguishability with Dependent Types (*POPL24*, [[file:papers/dcoi.pdf][paper]]) :: *Yiyun Liu*, Jonathan Chan, Jessica Shi, Stephanie Weirich
-
-- Dependently-Typed Programming with Logical Equality Reflection (*ICFP23*, [[file:papers/systemde.pdf][paper]], [[https://doi.org/10.1145/3607852][doi]]) ::
-  *Yiyun Liu*, Stephanie Weirich
-
-- A Formal Model of Checked C (*CSF22*, [[file:papers/checkedc.pdf][paper]], [[https://doi.ieeecomputersociety.org/10.1109/CSF54842.2022.9919657][doi]]) ::
-  Liyi Li, *Yiyun Liu*, Deena Postol, Leonidas Lampropoulos, David Van Horn, Michael Hicks
-
-- Verifying Replicated Data Types with Typeclass Refinements in Liquid Haskell (*OOPSLA20*, [[file:papers/vrdt.pdf][paper]], [[https://doi.org/10.1145/3428284][doi]]) ::
-  *Yiyun Liu*, James Parker, Patrick Redmond, Lindsey Kuper, Michael Hicks, Niki Vazou
+- Algorithmic Conversion with Surjective Pairing:  A Syntactic and
+  Untyped Approach \\
+  *Yiyun Liu*, Stephanie Weirich \\
+  under submission, [[file:papers/conf.pdf][draft]] \\
+- Consistency of a Dependent Calculus of Indistinguishability \\
+  *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
+  POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]] \\
+- Internalizing Indistinguishability with Dependent Types \\
+  *Yiyun Liu*, Jonathan Chan, Jessica Shi, Stephanie Weirich\\
+  POPL'24, [[file:papers/dcoi.pdf][paper]] \\
+- Dependently-Typed Programming with Logical Equality Reflection \\
+  *Yiyun Liu*, Stephanie Weirich \\
+  ICFP'23, [[file:papers/systemde.pdf][paper]], [[https://doi.org/10.1145/3607852][doi]] \\
+- Theoretical Pearl: Short and Mechanized Logical Relation for
+  Dependent Type Theories \\
+  *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
+  unpublished, [[file:papers/mltt.pdf][draft]] \\
+- A Formal Model of Checked C \\
+  Liyi Li, *Yiyun Liu*, Deena Postol, Leonidas Lampropoulos, David Van
+  Horn, Michael Hicks \\
+  CSF'22, [[file:papers/checkedc.pdf][paper]], [[https://doi.ieeecomputersociety.org/10.1109/CSF54842.2022.9919657][doi]] \\
+- Verifying Replicated Data Types with Typeclass Refinements in Liquid
+  Haskell \\
+  *Yiyun Liu*, James Parker, Patrick Redmond, Lindsey Kuper, Michael Hicks, Niki Vazou\\
+  OOPSLA'20, [[file:papers/vrdt.pdf][paper]], [[https://doi.org/10.1145/3428284][doi]] \\
