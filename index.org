@@ -32,7 +32,7 @@ Redex.
   POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]] \\
 - Internalizing Indistinguishability with Dependent Types \\
   *Yiyun Liu*, Jonathan Chan, Jessica Shi, Stephanie Weirich\\
-  POPL'24, [[file:papers/dcoi.pdf][paper]] \\
+  POPL'24, [[file:papers/dcoi.pdf][paper]], [[https://doi.org/10.1145/3632886][doi]] \\
 - Dependently-Typed Programming with Logical Equality Reflection \\
   *Yiyun Liu*, Stephanie Weirich \\
   ICFP'23, [[file:papers/systemde.pdf][paper]], [[https://doi.org/10.1145/3607852][doi]] \\
