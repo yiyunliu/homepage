@@ -7,7 +7,7 @@
 
 I am a final year CS PhD student at the University of
 Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie Weirich]]. My current research is about how dependently typed programming
-languages and graded type systems can benefit from each other.
+languages and dependency tracking can benefit from each other.
 
 
 I spend a lot of my time working in the Rocq proof assistant: I mechanize
