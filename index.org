@@ -1,9 +1,10 @@
 * Yiyun Liu
 - E-mail :: [[mailto:liuyiyun@seas.upenn.edu][liuyiyun@seas.upenn.edu]]
 - Bluesky :: [[https://bsky.app/profile/electriclam.com][Yiyun Liu@electriclam.com]]
-# - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]] (temporarily down)
+- Matrix :: @ohqo:electriclam.com
 - Blog :: [[https://blog.electriclam.com][blog.electriclam.com]]
-- Git :: [[https://github.com/yiyunliu][yiyunliu@github]], [[https://git.electriclam.com/yiyunliu][forgejo]]
+- Git :: [[https://git.electriclam.com/yiyunliu][forgejo]], [[https://github.com/yiyunliu][yiyunliu@github]]
+# - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]] (temporarily down)
 
 I am a final year CS PhD student at the University of
 Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie Weirich]]. My current research is about how dependently typed programming
