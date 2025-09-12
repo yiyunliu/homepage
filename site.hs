@@ -30,6 +30,9 @@ main =
     match "images/favicon.ico" $ do
       route (constRoute "favicon.ico")
       compile copyFileCompiler
+    match "images/*.jpg" $ do
+      route idRoute
+      compile copyFileCompiler
     match "index.org" $ do
       route $ setExtension "html"
       compile $ do
