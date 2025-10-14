@@ -34,7 +34,7 @@ Redex.
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
   Untyped Approach \\
   *Yiyun Liu*, Stephanie Weirich \\
-  under submission, [[file:papers/conf.pdf][draft]], [[./sp-eta-postpone][coqdoc]], [[https://git.electriclam.com/yiyunliu/sp-eta-postpone][code]] \\
+  under submission, [[file:papers/conf.pdf][draft]], [[./sp-eta-postpone/][coqdoc]], [[https://git.electriclam.com/yiyunliu/sp-eta-postpone][code]] \\
 - Consistency of a Dependent Calculus of Indistinguishability \\
   *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
   POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]] \\
