@@ -42,3 +42,17 @@ main =
           >>= loadAndApplyTemplate "templates/default.html" indexCtx
           >>= relativizeUrls
     match "templates/*" $ compile templateBodyCompiler
+
+  -- coqdoc for sp-eta-postpone
+    match "sp-eta-postpone/index.html" $ do
+      route idRoute
+      compile copyFileCompiler
+    match "sp-eta-postpone/html/**.html" $ do
+      route idRoute
+      compile copyFileCompiler
+    match "sp-eta-postpone/html/**.css" $ do
+      route idRoute
+      compile compressCssCompiler
+    match "sp-eta-postpone/html/**.js" $ do
+      route idRoute
+      compile copyFileCompiler
