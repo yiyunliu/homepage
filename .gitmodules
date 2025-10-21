@@ -1,3 +1,3 @@
 [submodule "sp-eta-postpone"]
 	path = sp-eta-postpone
-	url = ssh://git@git.electriclam.com:10444/yiyunliu/sp-eta-postpone.git
+	url = https://git.electriclam.com/yiyunliu/sp-eta-postpone.git
