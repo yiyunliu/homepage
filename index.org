@@ -66,24 +66,17 @@ simply running =tar xvf file.tar.zst= should automatically decompress
 Here are some developments (mostly mechanized proofs) that are not
 quite research-level but still somewhat useful.
 
-- Mechanized Parametricity and Normalization for System F$\omega$ \\
-  [[https://github.com/yiyunliu/system-f-omega][git]]
-- Ltac2 Quickstart Guide \\
-  [[https://blog.electriclam.com/ltac2/Ltac2Tutorial.quickstart.html][html]], [[https://github.com/yiyunliu/ltac2-tutorial][git]]
-- Typed Parallel One Step Reduction (TPOSR) with Autosubst \\
-  [[https://github.com/yiyunliu/TPOSR][git]]
-- An improved and mechanized proof of factorization à la Takahashi \\
-  [[https://github.com/yiyunliu/takahashi-factorization][git]]
+- Mechanized Parametricity and Normalization for System F$\omega$ ([[https://github.com/yiyunliu/system-f-omega][git]])
+- Ltac2 Quickstart Guide ([[https://blog.electriclam.com/ltac2/Ltac2Tutorial.quickstart.html][html]], [[https://github.com/yiyunliu/ltac2-tutorial][git]])
+- Typed Parallel One Step Reduction (TPOSR) with Autosubst ([[https://github.com/yiyunliu/TPOSR][git]])
+- An improved and mechanized proof of factorization à la Takahashi ([[https://github.com/yiyunliu/takahashi-factorization][git]])
 - A helper script that incrementally backups nspawn and incus
-  containers with borg \\
-  [[https://github.com/yiyunliu/incus-nspawn-to-borg][git]]
-- Lecture notes about inductive definitions for REPL25 \\
-  [[file:repl25-notes/inductive.pdf][draft]] \\
+  containers with borg ([[https://github.com/yiyunliu/incus-nspawn-to-borg][git]])
+- Lecture notes about inductive definitions for REPL25 ([[file:repl25-notes/inductive.pdf][draft]]) \\
   (Note: I'm quite happy with my way of bootstrapping inductive definitions
   and introducing induction principles, but the notes are otherwise incomplete.)
 - Mostly functional leetcoding (Racket, OCaml, and a trace amount of
-  Haskell, C++, Rust, and SML) \\
-  [[https://git.electriclam.com/yiyunliu/coding-exercises][git]]
+  Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
 
 * Changelog
 - 2025-11-18: Added missing artifact links and gave the option to
