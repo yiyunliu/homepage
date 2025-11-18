@@ -73,7 +73,7 @@ quite research-level but still somewhat useful.
 - Typed Parallel One Step Reduction (TPOSR) with Autosubst \\
   [[https://github.com/yiyunliu/TPOSR][git]]
 - An improved and mechanized proof of factorization à la Takahashi \\
-  [[git][https://github.com/yiyunliu/takahashi-factorization]]
+  [[https://github.com/yiyunliu/takahashi-factorization][git]]
 - A helper script that incrementally backups nspawn and incus
   containers with borg \\
   [[https://github.com/yiyunliu/incus-nspawn-to-borg][git]]
