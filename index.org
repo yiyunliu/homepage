@@ -34,25 +34,60 @@ Redex.
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
   Untyped Approach \\
   *Yiyun Liu*, Stephanie Weirich \\
-  POPL'26, [[file:papers/conf.pdf][draft]], [[./sp-eta-postpone/][coqdoc]], [[https://git.electriclam.com/yiyunliu/sp-eta-postpone][code]] \\
+  POPL'26, [[file:papers/conf.pdf][draft]], [[./sp-eta-postpone/][coqdoc]], rocq proofs ([[file:files/decsyn.tar.zst][tarball]], [[https://github.com/yiyunliu/sp-eta-postpone][git]]) \\
 - Consistency of a Dependent Calculus of Indistinguishability \\
   *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
-  POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]] \\
+  POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]], rocq proofs ([[file:files/dcoi-omega.tar.zst][tarball]], [[https://git.electriclam.com/yiyunliu/dcoi-omega][git]]) \\
 - Internalizing Indistinguishability with Dependent Types \\
   *Yiyun Liu*, Jonathan Chan, Jessica Shi, Stephanie Weirich\\
-  POPL'24, [[file:papers/dcoi.pdf][paper]], [[https://doi.org/10.1145/3632886][doi]] \\
+  POPL'24, [[file:papers/dcoi.pdf][paper]], [[https://doi.org/10.1145/3632886][doi]], code and rocq proofs ([[file:files/dcoi.tar.zst][tarball]], [[https://github.com/yiyunliu/system-dcr][git]]) \\
 - Dependently-Typed Programming with Logical Equality Reflection \\
   *Yiyun Liu*, Stephanie Weirich \\
-  ICFP'23, [[file:papers/systemde.pdf][paper]], [[https://doi.org/10.1145/3607852][doi]] \\
+  ICFP'23, [[file:papers/systemde.pdf][paper]], [[https://doi.org/10.1145/3607852][doi]], rocq proofs ([[file:files/system-de.tar.zst][tarball]], [[https://github.com/yiyunliu/LogicProgram][git]]) \\
 - Theoretical Pearl: Short and Mechanized Logical Relation for
   Dependent Type Theories \\
   *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
-  unpublished, [[file:papers/mltt.pdf][draft]] \\
+  unpublished, [[file:papers/mltt.pdf][draft]], updated and extended rocq proofs ([[file:files/mltt.tar.zst][tarball]], [[https://github.com/yiyunliu/mltt-consistency][git]]) \\
 - A Formal Model of Checked C \\
   Liyi Li, *Yiyun Liu*, Deena Postol, Leonidas Lampropoulos, David Van
   Horn, Michael Hicks \\
-  CSF'22, [[file:papers/checkedc.pdf][paper]], [[https://doi.ieeecomputersociety.org/10.1109/CSF54842.2022.9919657][doi]] \\
+  CSF'22, [[file:papers/checkedc.pdf][paper]], [[https://doi.ieeecomputersociety.org/10.1109/CSF54842.2022.9919657][doi]], redex model ([[file:files/checkedc-redex.tar.zst][tarball]]) \\
 - Verifying Replicated Data Types with Typeclass Refinements in Liquid
   Haskell \\
   *Yiyun Liu*, James Parker, Patrick Redmond, Lindsey Kuper, Michael Hicks, Niki Vazou\\
-  OOPSLA'20, [[file:papers/vrdt.pdf][paper]], [[https://doi.org/10.1145/3428284][doi]] \\
+  OOPSLA'20, [[file:papers/vrdt.pdf][paper]], [[https://doi.org/10.1145/3428284][doi]], code ([[file:files/crdt-in-liquidhaskell.tar.zst][tarball]], [[https://github.com/jprider63/vrdt/][git]]) \\
+
+Note: The tarballs are all compressed using zstd. On Mac OS and Linux (or
+other modern Unix-like systems),
+simply running =tar xvf file.tar.zst= should automatically decompress
+=file.tar.zst= and unpack its content.
+
+* Non-Research Stuff
+Here are some developments (mostly mechanized proofs) that are not
+quite research-level but still somewhat useful.
+
+- Mechanized Parametricity and Normalization for System F$\omega$ \\
+  [[https://github.com/yiyunliu/system-f-omega][git]]
+- Ltac2 Quickstart Guide \\
+  [[https://blog.electriclam.com/ltac2/Ltac2Tutorial.quickstart.html][html]], [[https://github.com/yiyunliu/ltac2-tutorial][git]]
+- Typed Parallel One Step Reduction (TPOSR) with Autosubst \\
+  [[https://github.com/yiyunliu/TPOSR][git]]
+- An improved and mechanized proof of factorization à la Takahashi \\
+  [[git][https://github.com/yiyunliu/takahashi-factorization]]
+- A helper script that incrementally backups nspawn and incus
+  containers with borg \\
+  [[https://github.com/yiyunliu/incus-nspawn-to-borg][git]]
+- Lecture notes about inductive definitions for REPL25 \\
+  [[file:repl25-notes/inductive.pdf][draft]] \\
+  (Note: I'm quite happy with my way of bootstrapping inductive definitions
+  and introducing induction principles, but the notes are otherwise incomplete.)
+- Mostly functional leetcoding (Racket, OCaml, and a trace amount of
+  Haskell, C++, Rust, and SML) \\
+  [[https://git.electriclam.com/yiyunliu/coding-exercises][git]]
+
+* Changelog
+- 2025-11-18: Added missing artifact links and gave the option to
+  download the compressed tarballs directly. Note that while some git
+  links point to my self-hosted git server, you should feel free to clone
+  and fork them on github. My plan is to eventually mirror all the public
+  repos on my private git server to github.

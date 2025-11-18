@@ -24,6 +24,9 @@ main =
     match "repl25-notes/*.pdf" $ do
       route idRoute
       compile copyFileCompiler
+    match "files/*" $ do
+      route idRoute
+      compile copyFileCompiler
     match "papers/*" $ do
       route idRoute
       compile copyFileCompiler
