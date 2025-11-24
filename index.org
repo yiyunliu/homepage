@@ -75,8 +75,8 @@ quite research-level but still somewhat useful.
 - Lecture notes about inductive definitions for REPL25 ([[file:repl25-notes/inductive.pdf][draft]]) \\
   (Note: I'm quite happy with my way of bootstrapping inductive definitions
   and introducing induction principles, but the notes are otherwise incomplete.)
-- Mostly functional leetcoding (Racket, OCaml, and a trace amount of
-  Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
+# - Mostly functional leetcoding (Racket, OCaml, and a trace amount of
+#   Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
 
 * Changelog
 - 2025-11-18: Added missing artifact links and gave the option to
