@@ -3,20 +3,20 @@
 <a href="/images/camel.jpg"><img width="150" src="/images/profile.jpg"> </a>
 #+end_export
 
-- E-mail :: [[mailto:liuyiyun@seas.upenn.edu][liuyiyun@seas.upenn.edu]]
+- E-mail :: [[mailto:yliu@electriclam.com][yliu@electriclam.com]]
 - Bluesky :: [[https://bsky.app/profile/electriclam.com][Yiyun Liu@electriclam.com]]
 - Matrix :: @ohqo:electriclam.com
 - Blog :: [[https://blog.electriclam.com][blog.electriclam.com]]
 - Git :: [[https://git.electriclam.com/yiyunliu][forgejo]], [[https://github.com/yiyunliu][yiyunliu@github]]
-# - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]] (temporarily down)
+- Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]]
 
+I am a research engineer at [[https://basis.ai][Basis Research Institute]]. I broadly work
+in the area of AI-assisted formal verification and harness/tooling design.
 
-
-
-I am a final year CS PhD student at the University of
-Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie Weirich]]. My current research is about how dependently typed programming
-languages and dependency tracking can benefit from each other.
-
+I got my PhD in CS at the University of Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie
+Weirich]]. My research was about how dependently typed
+programming languages and dependency tracking can benefit from each
+other.
 
 I spend a lot of my time working in the Rocq proof assistant: I mechanize
 all my correctness proofs, from syntactic type soundness to semantic
@@ -30,11 +30,16 @@ My research involved formal verification of
 replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
+I have also set up the IT infrastructure for my company's New York office and
+have done a lot of DevOps stuff on the side for fun. Try running =dig=
+on this page and you can see that it has a rather overkill setup with
+AWS's Cloudfront + S3.
+
 * Research
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
   Untyped Approach \\
   *Yiyun Liu*, Stephanie Weirich \\
-  POPL'26, [[file:papers/conf.pdf][draft]], [[./sp-eta-postpone/][coqdoc]], rocq proofs ([[file:files/decsyn.tar.zst][tarball]], [[https://github.com/yiyunliu/sp-eta-postpone][git]]) \\
+  POPL'26, [[https://doi.org/10.1145/3776672][doi]], [[./sp-eta-postpone/index.html][coqdoc]], rocq proofs ([[file:files/decsyn.tar.zst][tarball]], [[https://github.com/yiyunliu/sp-eta-postpone][git]]) \\
 - Consistency of a Dependent Calculus of Indistinguishability \\
   *Yiyun Liu*, Jonathan Chan, Stephanie Weirich\\
   POPL'25, [[file:papers/dcoiomega.pdf][paper]], [[https://doi.org/10.1145/3704843][doi]], rocq proofs ([[file:files/dcoi-omega.tar.zst][tarball]], [[https://git.electriclam.com/yiyunliu/dcoi-omega][git]]) \\

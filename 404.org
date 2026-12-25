@@ -1,0 +1,7 @@
+* 404 Not Found
+If you see this page, two things might have happened.
+- You typed in the URL manually but made a typo. If you
+  really think the resource should be there, email me at [[mailto:yliu@electriclam.com][yliu@electriclam.com]]
+- You clicked one of the links on my website or my paper but I broke
+  it by mistake. In that case, email me at [[mailto:yliu@electriclam.com][yliu@electriclam.com]] and
+  I'll fix it or send you the artifact that you're looking for

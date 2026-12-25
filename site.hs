@@ -13,7 +13,7 @@ hakyllConfig =
     }
 
 pandocOptions :: WriterOptions
-pandocOptions = defaultHakyllWriterOptions {writerHTMLMathMethod = MathML }
+pandocOptions = defaultHakyllWriterOptions {writerMathMethod = MathML }
 
 main :: IO ()
 main =
@@ -36,6 +36,13 @@ main =
     match "images/*.jpg" $ do
       route idRoute
       compile copyFileCompiler
+    match "404.org" $ do
+      route $ setExtension "html"
+      compile $ do
+        let indexCtx = constField "title" "404 Not Found" <> defaultContext
+        pandocCompiler
+          >>= applyAsTemplate indexCtx
+          >>= loadAndApplyTemplate "templates/default.html" indexCtx
     match "index.org" $ do
       route $ setExtension "html"
       compile $ do
