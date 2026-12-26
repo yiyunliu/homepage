@@ -31,9 +31,7 @@ replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
 I have also set up the IT infrastructure for my company's New York office and
-have done a lot of DevOps stuff on the side for fun. Try running =dig=
-on this page and you can see that it has a rather overkill setup with
-AWS's Cloudfront + S3.
+have done a lot of DevOps stuff on the side for fun.
 
 * Research
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
@@ -84,6 +82,10 @@ quite research-level but still somewhat useful.
 #   Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
 
 * Changelog
+- 2026-12-25: Updated my status and moved my website from my
+  9-year-old linode instance to AWS. If you are accessing
+  the page from anywhere outside of North America it'll load
+  significantly (although likely unnoticeably) faster.
 - 2025-11-18: Added missing artifact links and gave the option to
   download the compressed tarballs directly. Note that while some git
   links point to my self-hosted git server, you should feel free to clone
