@@ -10,7 +10,7 @@
 - Git :: [[https://git.electriclam.com/yiyunliu][forgejo]], [[https://github.com/yiyunliu][yiyunliu@github]]
 - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]]
 
-I am a research engineer at [[https://basis.ai][Basis Research Institute]]. I broadly work
+I am a research scientist at [[https://basis.ai][Basis Research Institute]]. I broadly work
 in the area of AI-assisted formal verification and harness/tooling design.
 
 I got my PhD in CS at the University of Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie
