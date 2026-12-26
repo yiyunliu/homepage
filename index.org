@@ -11,16 +11,15 @@
 - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]]
 
 I am a research scientist at [[https://basis.ai][Basis Research Institute]]. I broadly work
-in the area of AI-assisted formal verification and harness/tooling design.
+in the area of AI-assisted formal verification and harness/tooling
+design.
 
 I got my PhD in CS at the University of Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie
 Weirich]]. My research was about how dependently typed
 programming languages and dependency tracking can benefit from each
-other.
-
-I spend a lot of my time working in the Rocq proof assistant: I mechanize
+other. I spent a lot of my time working in the Rocq proof assistant: I mechanized
 all my correctness proofs, from syntactic type soundness to semantic
-logical consistency. And I look for ways to make such proofs as
+logical consistency. And I looked for ways to make such proofs as
 streamlined as possible, so we can be more confident about the design
 of our systems while still being productive at exploring new features.
 
@@ -30,8 +29,8 @@ My research involved formal verification of
 replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
-I have also set up the IT infrastructure for my company's New York office and
-have done a lot of DevOps stuff on the side for fun.
+I have also set up the IT infrastructure for my company's New York
+office, and have been doing a lot of DevOps stuff for fun on the side.
 
 * Research
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
@@ -82,6 +81,9 @@ quite research-level but still somewhat useful.
 #   Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
 
 * Changelog
+I like adding an entry here whenever I make a non-trivial change so
+everyone reading this page knows that I'm still alive.
+
 - 2026-12-25: Updated my status and moved my website from my
   9-year-old linode instance to AWS. If you are accessing
   the page from anywhere outside of North America it'll load
