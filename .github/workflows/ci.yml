@@ -1,0 +1,79 @@
+name: Build and Deploy the web page
+
+env:
+  GHC_VERSION: 9.12.5
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+
+      - name: Check formatting
+        run: |
+          v=0.21.1.0
+          curl -sSLo fourmolu.zip "https://github.com/fourmolu/fourmolu/releases/download/v$v/fourmolu-$v-linux-arm64.zip"
+          unzip -o fourmolu.zip -d fourmolu-bin
+          chmod +x fourmolu-bin/fourmolu-$v-linux-arm64/fourmolu
+          fourmolu-bin/fourmolu-$v-linux-arm64/fourmolu --mode check $(git ls-files '*.hs')
+
+      - name: Setup GHC
+        id: setup
+        uses: haskell-actions/setup@v2
+        with:
+          ghc-version: ${{ env.GHC_VERSION }}
+          cabal-version: 'latest'
+          cabal-update: true
+
+      - name: Cache cabal store and dist-newstyle
+        uses: actions/cache@v6
+        with:
+          path: |
+            ${{ steps.setup.outputs.cabal-store }}
+            dist-newstyle
+          key: ${{ runner.os }}-${{ env.GHC_VERSION }}-${{ hashFiles('**/*.cabal', '**/cabal.project', '**/cabal.project.freeze') }}
+          restore-keys: ${{ runner.os }}-${{ env.GHC_VERSION }}-
+
+      - name: Build Hakyll
+        run: cabal build
+
+      - name: Build site
+        run: cabal run site build
+
+      - name: Upload built site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: _site
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04-arm
+    permissions:
+      id-token: write
+    steps:
+      - name: configure aws credentials
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::875378933444:role/homepage_deploy_role
+          aws-region: us-east-2
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: site
+      - uses: reggionick/s3-deploy@v4
+        with:
+          folder: site
+          bucket: info-page-875378933444-us-east-2-an
+          bucket-region: us-east-2
+          dist-id: E5UONR5A5PR6M
