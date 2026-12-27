@@ -6,14 +6,6 @@ import Text.Pandoc.Options
 
 
 --------------------------------------------------------------------------------
-hakyllConfig :: Configuration
-hakyllConfig =
-    defaultConfiguration
-        { deployCommand =
-            "rsync  -ave 'ssh -p 10087'  _site/ alcymd@electriclam.com:/var/www/infopage --delete"
-        }
-
-
 pandocOptions :: WriterOptions
 pandocOptions = defaultHakyllWriterOptions{writerMathMethod = MathML}
 
