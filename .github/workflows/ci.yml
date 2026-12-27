@@ -71,9 +71,13 @@ jobs:
         with:
           name: site
           path: site
-      - uses: reggionick/s3-deploy@v4
+      - name: Set up Go
+        uses: actions/setup-go@v7
         with:
-          folder: site
-          bucket: info-page-875378933444-us-east-2-an
-          bucket-region: us-east-2
-          dist-id: E5UONR5A5PR6M
+          go-version: stable
+          cache: false
+      - name: Install s3deploy
+        run: go install github.com/bep/s3deploy/v2@v2.16.0
+      - name: Deploy
+        run: |
+          "$(go env GOPATH)/bin/s3deploy" -source site -bucket info-page-875378933444-us-east-2-an -region us-east-2 -distribution-id E5UONR5A5PR6M
