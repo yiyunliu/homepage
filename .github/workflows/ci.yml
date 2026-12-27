@@ -3,7 +3,6 @@ name: Build and Deploy the web page
 env:
   GHC_VERSION: 9.12.5
 
-
 on:
   pull_request:
   push:
@@ -60,7 +59,14 @@ jobs:
     needs: build
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04-arm
+    permissions:
+      id-token: write
     steps:
+      - name: configure aws credentials
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::875378933444:role/homepage_deploy_role
+          aws-region: us-east-2
       - uses: actions/download-artifact@v8
         with:
           name: site
@@ -68,6 +74,6 @@ jobs:
       - uses: reggionick/s3-deploy@v4
         with:
           folder: site
-          bucket: ${{ vars.S3_BUCKET }}
+          bucket: info-page-875378933444-us-east-2-an
           bucket-region: us-east-2
-          dist-id: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
+          dist-id: E5UONR5A5PR6M
