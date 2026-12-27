@@ -1,0 +1,54 @@
+name: Build and Deploy the web page
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Check formatting
+        uses: haskell-actions/run-fourmolu@v12
+        with:
+          version: "latest"
+
+      - name: Setup GHC
+        uses: haskell-actions/setup@v2
+        with:
+          ghc-version: '9.12'
+          cabal-version: 'latest'
+          cabal-update: true
+
+      - name: Build Hakyll
+        run: cabal build
+
+      - name: Build site
+        run: cabal run site build
+
+      - name: Upload built site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: _site
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04-arm
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: site
+      - uses: reggionick/s3-deploy@v4
+        with:
+          folder: site
+          bucket: ${{ vars.S3_BUCKET }}
+          bucket-region: us-east-2
+          dist-id: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
