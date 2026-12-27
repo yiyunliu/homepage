@@ -1,5 +1,9 @@
 name: Build and Deploy the web page
 
+env:
+  GHC_VERSION: 9.12.5
+
+
 on:
   pull_request:
   push:
@@ -11,6 +15,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          submodules: true
 
       - name: Check formatting
         run: |
@@ -21,11 +27,21 @@ jobs:
           fourmolu-bin/fourmolu-$v-linux-arm64/fourmolu --mode check $(git ls-files '*.hs')
 
       - name: Setup GHC
+        id: setup
         uses: haskell-actions/setup@v2
         with:
-          ghc-version: '9.12'
+          ghc-version: ${{ env.GHC_VERSION }}
           cabal-version: 'latest'
           cabal-update: true
+
+      - name: Cache cabal store and dist-newstyle
+        uses: actions/cache@v6
+        with:
+          path: |
+            ${{ steps.setup.outputs.cabal-store }}
+            dist-newstyle
+          key: ${{ runner.os }}-${{ env.GHC_VERSION }}-${{ hashFiles('**/*.cabal', '**/cabal.project', '**/cabal.project.freeze') }}
+          restore-keys: ${{ runner.os }}-${{ env.GHC_VERSION }}-
 
       - name: Build Hakyll
         run: cabal build
