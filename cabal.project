@@ -1,0 +1,4 @@
+packages:
+  ./infopage.cabal
+jobs: $ncpus
+semaphore: True
