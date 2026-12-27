@@ -4,6 +4,7 @@
 import Hakyll
 import Text.Pandoc.Options
 
+
 --------------------------------------------------------------------------------
 hakyllConfig :: Configuration
 hakyllConfig =
@@ -12,8 +13,10 @@ hakyllConfig =
             "rsync  -ave 'ssh -p 10087'  _site/ alcymd@electriclam.com:/var/www/infopage --delete"
         }
 
+
 pandocOptions :: WriterOptions
 pandocOptions = defaultHakyllWriterOptions{writerMathMethod = MathML}
+
 
 main :: IO ()
 main =
