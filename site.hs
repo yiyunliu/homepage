@@ -12,7 +12,7 @@ pandocOptions = defaultHakyllWriterOptions{writerMathMethod = MathML}
 
 main :: IO ()
 main =
-    hakyllWith hakyllConfig $ do
+    hakyll $ do
         match "css/*.css" $ do
             route idRoute
             compile compressCssCompiler
