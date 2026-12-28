@@ -19,12 +19,9 @@ jobs:
           lfs: true
 
       - name: Check formatting
-        run: |
-          v=0.21.1.0
-          curl -sSLo fourmolu.zip "https://github.com/fourmolu/fourmolu/releases/download/v$v/fourmolu-$v-linux-arm64.zip"
-          unzip -o fourmolu.zip -d fourmolu-bin
-          chmod +x fourmolu-bin/fourmolu-$v-linux-arm64/fourmolu
-          fourmolu-bin/fourmolu-$v-linux-arm64/fourmolu --mode check $(git ls-files '*.hs')
+        uses: haskell-actions/run-fourmolu@v14
+        with:
+          version: "latest"
 
       - name: Setup GHC
         id: setup
