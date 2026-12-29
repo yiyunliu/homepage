@@ -11,17 +11,13 @@
 - Mastodon :: [[https://mastodon.electriclam.com/@yiyunliu][yiyunliu@mastodon.electriclam.com]]
 
 I am a research scientist at [[https://basis.ai][Basis Research Institute]]. I broadly work
-in the area of AI-assisted formal verification and harness/tooling
-design.
+in the area of formal verification, compilers, and harness & tooling
+design for LLMs.
 
 I got my PhD in CS at the University of Pennsylvania, advised by [[https://www.seas.upenn.edu/~sweirich/][Prof. Stephanie
 Weirich]]. My research was about how dependently typed
 programming languages and dependency tracking can benefit from each
-other. I spent a lot of my time working in the Rocq proof assistant: I mechanized
-all my correctness proofs, from syntactic type soundness to semantic
-logical consistency. And I looked for ways to make such proofs as
-streamlined as possible, so we can be more confident about the design
-of our systems while still being productive at exploring new features.
+other. I mechanized all my work in the Rocq theorem prover.
 
 I got my MS degree from the University of Maryland, advised
 by [[https://mhicks.me/][Prof. Michael Hicks]].
@@ -30,7 +26,10 @@ replicated data types, random testing, and modeling of CheckedC in
 Redex.
 
 I have also set up the IT infrastructure for my company's New York
-office, and have been doing a lot of DevOps stuff for fun on the side.
+office, and enjoy doing DevOps and networking projects in my free
+time. You can find a rather overkill AWS and CI setup for this page on
+my github. My home router is a Debian Linux mini PC with handwritten
+nftables rules and networkd config files.
 
 * Research
 - Algorithmic Conversion with Surjective Pairing:  A Syntactic and
@@ -77,8 +76,6 @@ quite research-level but still somewhat useful.
 - Lecture notes about inductive definitions for REPL25 ([[file:repl25-notes/inductive.pdf][draft]]) \\
   (Note: I'm quite happy with my way of bootstrapping inductive definitions
   and introducing induction principles, but the notes are otherwise incomplete.)
-# - Mostly functional leetcoding (Racket, OCaml, and a trace amount of
-#   Haskell, C++, Rust, and SML) ([[https://git.electriclam.com/yiyunliu/coding-exercises][git]])
 
 * Changelog
 I like adding an entry here whenever I make a non-trivial change so
